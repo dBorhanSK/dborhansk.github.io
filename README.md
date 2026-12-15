@@ -18,7 +18,7 @@
 5. شاخه `main` و پوشه `/(root)` را انتخاب و **Save** کنید.
 6. پس از پایان انتشار، آدرس زیر در دسترس خواهد بود:
 
-   https://dborhansk.github.io/telegram-promo-site/
+   https://dborhansk.github.io/FreeMedia/
 
 اگر نام کاربری یا نام مخزن GitHub متفاوت است، نشانی canonical و Open Graph در `index.html` و نشانی Sitemap در `robots.txt` و `sitemap.xml` را نیز تغییر دهید.
 
