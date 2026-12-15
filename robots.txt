@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dborhansk.github.io/telegram-promo-site/sitemap.xml
