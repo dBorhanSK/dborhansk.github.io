@@ -1,46 +1,55 @@
 (() => {
+  'use strict';
   const root = document.documentElement;
-  const langToggle = document.getElementById('languageToggle');
-  const menuToggle = document.getElementById('menuToggle');
+  const languageButton = document.getElementById('languageToggle');
+  const menuButton = document.getElementById('menuToggle');
   const nav = document.getElementById('siteNav');
 
-  const applyLanguage = (lang) => {
-    const isEnglish = lang === 'en';
-    root.lang = lang;
-    root.dir = isEnglish ? 'ltr' : 'rtl';
-    document.querySelectorAll('[data-fa][data-en]').forEach((element) => {
-      element.innerHTML = isEnglish ? element.dataset.en : element.dataset.fa;
-    });
-    document.title = isEnglish
-      ? 'Borhan_SK | Website & Telegram Bot Development'
-      : 'Borhan_SK | طراحی سایت، ربات تلگرام و دیباگ';
-    document.querySelector('meta[name="description"]')?.setAttribute('content', isEnglish
-      ? 'Website development, custom Telegram bots and project debugging by Borhan_SK. Contact me to discuss your project.'
-      : 'طراحی وب‌سایت، ساخت ربات تلگرام و رفع خطا و دیباگ پروژه‌ها توسط Borhan_SK. برای ثبت سفارش پیام بدهید.');
-    if (langToggle) {
-      langToggle.textContent = isEnglish ? 'فا' : 'EN';
-      langToggle.setAttribute('aria-label', isEnglish ? 'تغییر زبان به فارسی' : 'Switch language to English');
-    }
-    try { localStorage.setItem('borhansk-language', lang); } catch (_) { /* storage may be unavailable */ }
+  const descriptions = {
+    fa: 'طراحی و توسعه وب‌سایت، ساخت ربات تلگرام، دیباگ و انجام کارهای برنامه‌نویسی توسط Borhan_SK. برای ثبت سفارش پیام بدهید.',
+    en: 'Website development, custom Telegram bots, debugging and focused coding tasks by Borhan_SK. Get in touch to discuss your project.'
+  };
+  const titles = {
+    fa: 'Borhan_SK | طراحی سایت، ربات تلگرام و برنامه‌نویسی',
+    en: 'Borhan_SK | Website & Telegram Bot Development'
   };
 
-  let savedLanguage = 'fa';
-  try { savedLanguage = localStorage.getItem('borhansk-language') || 'fa'; } catch (_) { /* use Persian default */ }
-  applyLanguage(savedLanguage === 'en' ? 'en' : 'fa');
+  function applyLanguage(language) {
+    const lang = language === 'en' ? 'en' : 'fa';
+    root.lang = lang;
+    root.dir = lang === 'en' ? 'ltr' : 'rtl';
+    document.querySelectorAll('[data-fa][data-en]').forEach((element) => {
+      element.innerHTML = lang === 'en' ? element.dataset.en : element.dataset.fa;
+    });
+    document.title = titles[lang];
+    document.querySelector('meta[name="description"]')?.setAttribute('content', descriptions[lang]);
+    document.querySelector('meta[property="og:description"]')?.setAttribute('content', descriptions[lang]);
+    if (languageButton) {
+      languageButton.textContent = lang === 'en' ? 'فا' : 'EN';
+      languageButton.setAttribute('aria-label', lang === 'en' ? 'Switch language to Persian' : 'Switch language to English');
+    }
+    try { localStorage.setItem('borhansk-language', lang); } catch (_) { /* local storage is optional */ }
+  }
 
-  langToggle?.addEventListener('click', () => {
+  let preferredLanguage = 'fa';
+  try { preferredLanguage = localStorage.getItem('borhansk-language') || 'fa'; } catch (_) { /* use Persian */ }
+  applyLanguage(preferredLanguage);
+
+  languageButton?.addEventListener('click', () => {
     applyLanguage(root.lang === 'fa' ? 'en' : 'fa');
   });
 
-  menuToggle?.addEventListener('click', () => {
-    const isOpen = nav.classList.toggle('is-open');
-    menuToggle.setAttribute('aria-expanded', String(isOpen));
+  menuButton?.addEventListener('click', () => {
+    const isOpen = nav?.classList.toggle('is-open') ?? false;
+    menuButton.setAttribute('aria-expanded', String(isOpen));
+    menuButton.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
   });
 
   nav?.querySelectorAll('a').forEach((link) => {
     link.addEventListener('click', () => {
       nav.classList.remove('is-open');
-      menuToggle?.setAttribute('aria-expanded', 'false');
+      menuButton?.setAttribute('aria-expanded', 'false');
+      menuButton?.setAttribute('aria-label', 'Open menu');
     });
   });
 })();
