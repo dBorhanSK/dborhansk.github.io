@@ -3,163 +3,143 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080b18">
-  <meta name="description" content="به دو کانال تلگرامی ما بپیوند؛ ورود مستقیم به کانال‌های اصلی با یک کلیک.">
+  <meta name="theme-color" content="#071326">
+  <meta name="description" content="طراحی وب‌سایت، ساخت ربات تلگرام و رفع خطا و دیباگ پروژه‌ها توسط Borhan_SK. برای ثبت سفارش پیام بدهید.">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fa_IR">
-  <meta property="og:url" content="https://dborhansk.github.io/telegram-promo-site/">
-  <meta property="og:title" content="دو کانال تلگرام | به ما بپیوند">
-  <meta property="og:description" content="دو کانال اصلی تلگرام؛ انتخاب کن و مستقیم وارد شو.">
+  <meta property="og:url" content="https://dborhansk.github.io/FreeMedia/">
+  <meta property="og:title" content="Borhan_SK | طراحی سایت و ربات تلگرام">
+  <meta property="og:description" content="طراحی وب‌سایت، ساخت ربات تلگرام و دیباگ پروژه‌ها. برای سفارش مستقیم پیام بدهید.">
+  <meta property="og:image" content="https://dborhansk.github.io/FreeMedia/assets/images/borhan-sk-logo.webp">
   <meta property="og:site_name" content="Borhan_SK">
-  <title>دو کانال اصلی مدیا آزاد و استیکر</title>
-  <link rel="canonical" href="https://dborhansk.github.io/telegram-promo-site/">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <title>Borhan_SK | طراحی سایت، ربات تلگرام و دیباگ</title>
+  <link rel="canonical" href="https://dborhansk.github.io/FreeMedia/">
+  <link rel="icon" href="assets/images/borhan-sk-logo.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
   <script src="assets/js/main.js" defer></script>
 </head>
 <body>
-  <div class="ambient ambient-one" aria-hidden="true"></div>
-  <div class="ambient ambient-two" aria-hidden="true"></div>
-  <div class="noise" aria-hidden="true"></div>
+  <div class="ambient ambient-a" aria-hidden="true"></div>
+  <div class="ambient ambient-b" aria-hidden="true"></div>
+  <div class="grid-glow" aria-hidden="true"></div>
 
-  <header class="topbar">
-    <a class="brand" href="#home" aria-label="صفحه اصلی">
-      <span class="brand-icon" aria-hidden="true"><span>✦</span></span>
-      <span class="brand-text"><strong>TELEGRAM<span> HUB</span></strong><small>دنیای کانال‌های ما</small></span>
+  <header class="topbar wrap">
+    <a class="brand" href="#home" aria-label="Borhan_SK home">
+      <img src="assets/images/borhan-sk-logo.webp" alt="Borhan_SK logo" class="brand-logo">
+      <span class="brand-name">Borhan<span>_SK</span><small data-fa="طراحی و توسعه دیجیتال" data-en="Digital design & development">طراحی و توسعه دیجیتال</small></span>
     </a>
-    <button class="menu-toggle" id="menuToggle" type="button" aria-label="باز کردن منو" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-    <nav class="nav" id="mainNav" aria-label="منوی اصلی">
-      <a href="#home">خانه</a>
-      <a href="#channels">کانال‌های اصلی</a>
-      <a href="#about">درباره</a>
-      <a class="nav-button" href="https://t.me/estikr_sex" target="_blank" rel="noopener noreferrer">عضویت در تلگرام <span>↗</span></a>
+    <nav class="nav" id="siteNav" aria-label="Main navigation">
+      <a href="#home" data-fa="خانه" data-en="Home">خانه</a>
+      <a href="#services" data-fa="خدمات" data-en="Services">خدمات</a>
+      <a href="#work" data-fa="نمونه‌کارها" data-en="Work samples">نمونه‌کارها</a>
+      <a href="#process" data-fa="مراحل کار" data-en="How it works">مراحل کار</a>
+      <a class="nav-cta" href="https://t.me/Borhan_SK" target="_blank" rel="noopener noreferrer"><span data-fa="ثبت سفارش" data-en="Order a project">ثبت سفارش</span><b>↗</b></a>
     </nav>
+    <div class="header-actions">
+      <button class="lang-switch" id="languageToggle" type="button" aria-label="Switch language">EN</button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
   </header>
 
   <main>
-    <section class="hero page-width" id="home">
+    <section class="hero wrap" id="home">
       <div class="hero-copy">
-        <div class="eyebrow"><i></i> مقصدت برای دنبال‌کردن کانال‌های ما</div>
-        <h1>یه کلیک تا دنیای<br><span class="gradient-text">کانال‌های تلگرام ما</span></h1>
-        <p class="hero-lead">دو کانال اصلی ما رو بشناس، کانال دلخواهت رو انتخاب کن و مستقیم وارد تلگرام شو. برای اینکه چیزی رو از دست ندی، هر دو کانال رو دنبال کن.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="https://t.me/estikr_sex" target="_blank" rel="noopener noreferrer">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.7 3.4 18.5 20c-.2 1.2-.9 1.5-1.8 1l-5-3.7-2.4 2.3c-.3.3-.6.6-1.2.6l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L6.1 13.7 1.2 12.2c-1.1-.3-1.1-1.1.2-1.6L20.5 3c.9-.3 1.6.2 1.2.4Z"/></svg>
-            عضویت در کانال اول <span>↗</span>
-          </a>
-          <a class="button button-glass" href="https://t.me/nod_estikr" target="_blank" rel="noopener noreferrer">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.7 3.4 18.5 20c-.2 1.2-.9 1.5-1.8 1l-5-3.7-2.4 2.3c-.3.3-.6.6-1.2.6l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L6.1 13.7 1.2 12.2c-1.1-.3-1.1-1.1.2-1.6L20.5 3c.9-.3 1.6.2 1.2.4Z"/></svg>
-            عضویت در کانال دوم <span>↗</span>
-          </a>
+        <div class="eyebrow"><span class="status-dot"></span><span data-fa="برنامه‌نویسی، طراحی و حل مسئله" data-en="Development, design & problem solving">برنامه‌نویسی، طراحی و حل مسئله</span></div>
+        <h1 data-fa="ایده‌ات رو به یک<br> <em>محصول دیجیتال</em> تبدیل کن." data-en="Turn your idea into a<br> <em>digital product.</em>">ایده‌ات رو به یک<br> <em>محصول دیجیتال</em> تبدیل کن.</h1>
+        <p class="hero-desc" data-fa="از طراحی وب‌سایت و ساخت ربات تلگرام تا رفع خطا و دیباگ پروژه‌ها؛ برای اجرای ایده یا حل مشکل فنی، همراهت هستم." data-en="From website design and Telegram bot development to debugging and fixing project issues — let's build your idea or solve your technical problem.">از طراحی وب‌سایت و ساخت ربات تلگرام تا رفع خطا و دیباگ پروژه‌ها؛ برای اجرای ایده یا حل مشکل فنی، همراهت هستم.</p>
+        <div class="hero-buttons">
+          <a class="button primary" href="https://t.me/Borhan_SK" target="_blank" rel="noopener noreferrer"><span data-fa="سفارش پروژه در تلگرام" data-en="Order via Telegram">سفارش پروژه در تلگرام</span><b>↗</b></a>
+          <a class="button secondary" href="https://t.me/Borhan_SK_bot" target="_blank" rel="noopener noreferrer"><span data-fa="دیدن نمونه‌کارها" data-en="Explore my work">دیدن نمونه‌کارها</span><b>↗</b></a>
         </div>
-        <div class="hero-footnote"><span class="sparkle">✧</span> ورود مستقیم به تلگرام؛ ساده، سریع و رایگان</div>
+        <div class="hero-note"><span class="note-mark">✦</span><span data-fa="برای توضیح سفارش، مستقیم پیام بده؛ با هم بررسیش می‌کنیم." data-en="Message me directly with your requirements and we'll discuss your project.">برای توضیح سفارش، مستقیم پیام بده؛ با هم بررسیش می‌کنیم.</span></div>
       </div>
 
-      <div class="hero-visual" aria-label="نمای گرافیکی دو کانال تلگرام">
-        <div class="visual-ring ring-a"></div>
-        <div class="visual-ring ring-b"></div>
-        <div class="visual-orb orb-a"></div>
-        <div class="visual-orb orb-b"></div>
-        <div class="telegram-tile tile-back"><span>✦</span><small>CHANNEL 02</small><b>کانال دوم</b></div>
-        <div class="telegram-tile tile-front">
-          <div class="tile-top"><span class="tile-symbol">➤</span><span class="live-dot">LIVE</span></div>
-          <small>OUR MAIN CHANNEL</small>
-          <strong>کانال اصلی</strong>
-          <b class="tile-handle">@estikr_sex</b>
-          <span class="tile-join">همین حالا همراه شو <i>↗</i></span>
-        </div>
-        <span class="floating-star star-one">✦</span>
-        <span class="floating-star star-two">✧</span>
-        <span class="floating-star star-three">✳</span>
+      <div class="hero-visual">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="logo-frame"><div class="logo-frame-glow"></div><img src="assets/images/borhan-sk-logo.webp" alt="Borhan_SK" class="hero-logo"></div>
+        <div class="floating-tag tag-code"><span class="tag-icon">&lt;/&gt;</span><span><b>Code</b><small data-fa="تمیز و کاربردی" data-en="Clean & practical">تمیز و کاربردی</small></span></div>
+        <div class="floating-tag tag-bot"><span class="tag-icon">⌘</span><span><b>Telegram Bots</b><small data-fa="ربات‌های اختصاصی" data-en="Custom automation">ربات‌های اختصاصی</small></span></div>
+        <div class="visual-caption"><span></span><span data-fa="از ایده تا اجرا" data-en="From idea to launch">از ایده تا اجرا</span></div>
       </div>
     </section>
 
-    <section class="trust-strip" aria-label="ویژگی‌ها">
-      <div class="trust-inner page-width">
-        <span><i>✦</i> دو کانال اصلی</span>
-        <span><i>↗</i> ورود مستقیم به تلگرام</span>
-        <span><i>∞</i> دسترسی آسان و رایگان</span>
-      </div>
+    <section class="quick-bar wrap" aria-label="Core services">
+      <div><b>01</b><span data-fa="طراحی وب‌سایت" data-en="Website design">طراحی وب‌سایت</span></div>
+      <div><b>02</b><span data-fa="ساخت ربات تلگرام" data-en="Telegram bots">ساخت ربات تلگرام</span></div>
+      <div><b>03</b><span data-fa="دیباگ و رفع خطا" data-en="Debugging & fixes">دیباگ و رفع خطا</span></div>
     </section>
 
-    <section class="channels page-width" id="channels">
+    <section class="section wrap" id="services">
       <div class="section-heading">
-        <div>
-          <span class="section-eyebrow">انتخاب با توئه</span>
-          <h2>کانال‌های <span class="gradient-text">اصلی ما</span></h2>
-        </div>
-        <p>برای همراهی کامل، هر دو کانال رو دنبال کن. روی دکمه هر کارت بزن تا مستقیم وارد کانال بشی.</p>
+        <div><span class="section-kicker" data-fa="چه کاری انجام می‌دم؟" data-en="WHAT I DO">چه کاری انجام می‌دم؟</span><h2 data-fa="خدماتی برای ساختن<br><em>چیزهای کاربردی</em>" data-en="Services to build<br><em>useful things</em>">خدماتی برای ساختن<br><em>چیزهای کاربردی</em></h2></div>
+        <p data-fa="چه یک ایده تازه داشته باشی و چه بخواهی پروژه فعلی‌ات درست کار کند، می‌توانیم از همین‌جا شروع کنیم." data-en="Whether you have a new idea or need an existing project fixed, we can start right here.">چه یک ایده تازه داشته باشی و چه بخواهی پروژه فعلی‌ات درست کار کند، می‌توانیم از همین‌جا شروع کنیم.</p>
       </div>
-
-      <div class="channel-grid">
-        <article class="channel-card card-primary">
-          <div class="card-decoration decoration-one" aria-hidden="true"></div>
-          <div class="card-header"><span class="channel-icon">✦</span><span class="main-label"><i></i> کانال اصلی اول</span></div>
-          <div class="channel-number">01</div>
-          <div class="card-content">
-            <span class="card-overline">ESTIKR</span>
-            <h3>کانال اول</h3>
-            <p>برای دنبال‌کردن کانال اول، از اینجا وارد تلگرام شو و همراه ما باش.</p>
-            <div class="channel-address">@estikr_sex</div>
-            <a class="button button-primary card-button" href="https://t.me/estikr_sex" target="_blank" rel="noopener noreferrer">ورود به کانال اول <span>↗</span></a>
-          </div>
+      <div class="service-grid">
+        <article class="service-card">
+          <div class="service-top"><span class="service-icon">⌘</span><span class="service-index">01 / WEB</span></div>
+          <h3 data-fa="طراحی و توسعه وب‌سایت" data-en="Website design & development">طراحی و توسعه وب‌سایت</h3>
+          <p data-fa="طراحی سایت‌های مدرن، واکنش‌گرا و متناسب با نیاز پروژه؛ از صفحات معرفی و شخصی تا وب‌سایت‌های خدماتی." data-en="Modern, responsive websites tailored to your needs — from personal landing pages to service websites.">طراحی سایت‌های مدرن، واکنش‌گرا و متناسب با نیاز پروژه؛ از صفحات معرفی و شخصی تا وب‌سایت‌های خدماتی.</p>
+          <span class="service-arrow">↗</span>
         </article>
-
-        <article class="channel-card card-secondary">
-          <div class="card-decoration decoration-two" aria-hidden="true"></div>
-          <div class="card-header"><span class="channel-icon">✧</span><span class="main-label"><i></i> کانال اصلی دوم</span></div>
-          <div class="channel-number">02</div>
-          <div class="card-content">
-            <span class="card-overline">NOD ESTIKR</span>
-            <h3>کانال دوم</h3>
-            <p>کانال دوم ما رو هم دنبال کن تا به‌سادگی به هر دو کانال دسترسی داشته باشی.</p>
-            <div class="channel-address">@nod_estikr</div>
-            <a class="button button-secondary card-button" href="https://t.me/nod_estikr" target="_blank" rel="noopener noreferrer">ورود به کانال دوم <span>↗</span></a>
-          </div>
+        <article class="service-card featured-service">
+          <div class="service-top"><span class="service-icon">&lt;/&gt;</span><span class="service-index">02 / BOT</span></div>
+          <h3 data-fa="ساخت ربات تلگرام" data-en="Telegram bot development">ساخت ربات تلگرام</h3>
+          <p data-fa="پیاده‌سازی ربات‌های اختصاصی برای مدیریت، پاسخ‌گویی، خودکارسازی کارها و قابلیت‌های موردنیاز کسب‌وکار." data-en="Custom Telegram bots for management, automated replies, workflows and business-specific features.">پیاده‌سازی ربات‌های اختصاصی برای مدیریت، پاسخ‌گویی، خودکارسازی کارها و قابلیت‌های موردنیاز کسب‌وکار.</p>
+          <span class="service-arrow">↗</span>
+        </article>
+        <article class="service-card">
+          <div class="service-top"><span class="service-icon">⚙</span><span class="service-index">03 / FIX</span></div>
+          <h3 data-fa="دیباگ و رفع مشکلات" data-en="Debugging & troubleshooting">دیباگ و رفع مشکلات</h3>
+          <p data-fa="بررسی خطاها، پیدا کردن علت مشکلات و اصلاح بخش‌های خراب سایت، ربات یا کدهای برنامه‌نویسی." data-en="Find the cause of errors and fix broken parts of websites, bots or codebases.">بررسی خطاها، پیدا کردن علت مشکلات و اصلاح بخش‌های خراب سایت، ربات یا کدهای برنامه‌نویسی.</p>
+          <span class="service-arrow">↗</span>
+        </article>
+        <article class="service-card">
+          <div class="service-top"><span class="service-icon">✳</span><span class="service-index">04 / TASKS</span></div>
+          <h3 data-fa="کارهای کوچک برنامه‌نویسی" data-en="Small coding tasks">کارهای کوچک برنامه‌نویسی</h3>
+          <p data-fa="تغییرات جزئی، اضافه‌کردن قابلیت، اصلاح رابط کاربری و انجام کارهای فنی کوچک در پروژه‌های موجود." data-en="Small improvements, feature additions, UI adjustments and other focused technical tasks.">تغییرات جزئی، اضافه‌کردن قابلیت، اصلاح رابط کاربری و انجام کارهای فنی کوچک در پروژه‌های موجود.</p>
+          <span class="service-arrow">↗</span>
         </article>
       </div>
-      <div class="channels-bottom"><span class="bottom-line"></span><span>هر دو کانال در دسترس تو هستند</span><span class="bottom-line"></span></div>
     </section>
 
-    <section class="callout page-width" id="about">
-      <div class="callout-glow" aria-hidden="true"></div>
-      <div class="callout-icon">✦</div>
-      <div class="callout-copy">
-        <span class="section-eyebrow">همین حالا شروع کن</span>
-        <h2>از هر دو کانال <span class="gradient-text">جا نمون!</span></h2>
-        <p>کانال اول و دوم رو باز کن، عضو شو و این صفحه رو برای دسترسی سریع نگه دار.</p>
+    <section class="work-section" id="work">
+      <div class="work-inner wrap">
+        <div class="work-copy"><span class="section-kicker" data-fa="پروژه‌های انجام‌شده" data-en="SELECTED WORK">پروژه‌های انجام‌شده</span><h2 data-fa="نمونه‌کارها رو<br><em>در تلگرام ببین</em>" data-en="See my work<br><em>on Telegram</em>">نمونه‌کارها رو<br><em>در تلگرام ببین</em></h2><p data-fa="نمونه پروژه‌ها، کارهای انجام‌شده و به‌روزرسانی‌ها در کانال تلگرام قرار می‌گیرند. برای دیدن آن‌ها وارد کانال شو." data-en="Project examples, completed work and updates are shared on my Telegram channel. Visit the channel to explore them.">نمونه پروژه‌ها، کارهای انجام‌شده و به‌روزرسانی‌ها در کانال تلگرام قرار می‌گیرند. برای دیدن آن‌ها وارد کانال شو.</p><a class="button primary" href="https://t.me/Borhan_SK_bot" target="_blank" rel="noopener noreferrer"><span data-fa="مشاهده کانال و نمونه‌کارها" data-en="View channel & portfolio">مشاهده کانال و نمونه‌کارها</span><b>↗</b></a></div>
+        <div class="work-preview"><div class="preview-glow"></div><div class="preview-window"><div class="window-bar"><i></i><i></i><i></i><span> BORHAN_SK / PROJECTS</span></div><div class="window-content"><div class="preview-label">SELECTED PROJECTS</div><div class="preview-line wide"></div><div class="preview-line mid"></div><div class="preview-blocks"><span></span><span></span><span></span></div><div class="preview-code"><b>&lt;/&gt;</b><span>Build · Create · Improve</span></div></div></div><div class="preview-stamp">B<span>_</span>SK</div></div>
       </div>
-      <div class="callout-actions">
-        <a class="button button-primary" href="https://t.me/estikr_sex" target="_blank" rel="noopener noreferrer">کانال اول <span>↗</span></a>
-        <a class="button button-glass" href="https://t.me/nod_estikr" target="_blank" rel="noopener noreferrer">کانال دوم <span>↗</span></a>
+    </section>
+
+    <section class="section wrap process-section" id="process">
+      <div class="section-heading process-heading"><div><span class="section-kicker" data-fa="شروع یک همکاری" data-en="LET'S WORK TOGETHER">شروع یک همکاری</span><h2 data-fa="مراحل انجام <em>سفارش</em>" data-en="The project <em>process</em>">مراحل انجام <em>سفارش</em></h2></div><p data-fa="برای شروع لازم نیست توضیحات فنی پیچیده‌ای آماده کنی؛ فقط بگو چه چیزی لازم داری." data-en="You don't need a detailed technical brief to get started. Just tell me what you need.">برای شروع لازم نیست توضیحات فنی پیچیده‌ای آماده کنی؛ فقط بگو چه چیزی لازم داری.</p></div>
+      <div class="steps-grid">
+        <div class="step"><span>01</span><h3 data-fa="پیام در تلگرام" data-en="Send a message">پیام در تلگرام</h3><p data-fa="ایده یا مشکل پروژه‌ات رو در PV توضیح بده." data-en="Describe your idea or issue in a Telegram DM.">ایده یا مشکل پروژه‌ات رو در PV توضیح بده.</p></div>
+        <div class="step"><span>02</span><h3 data-fa="بررسی و هماهنگی" data-en="Review & plan">بررسی و هماهنگی</h3><p data-fa="نیازمندی‌ها و جزئیات کار رو با هم مشخص می‌کنیم." data-en="We'll clarify the requirements and project details together.">نیازمندی‌ها و جزئیات کار رو با هم مشخص می‌کنیم.</p></div>
+        <div class="step"><span>03</span><h3 data-fa="اجرا و تحویل" data-en="Build & delivery">اجرا و تحویل</h3><p data-fa="پس از توافق، کار انجام می‌شه و نتیجه تحویل داده می‌شه." data-en="Once agreed, the work is completed and delivered.">پس از توافق، کار انجام می‌شه و نتیجه تحویل داده می‌شه.</p></div>
       </div>
+    </section>
+
+    <section class="contact-banner wrap">
+      <div class="contact-orb" aria-hidden="true"></div><div class="contact-text"><span class="section-kicker" data-fa="آماده‌ای شروع کنیم؟" data-en="READY TO GET STARTED?">آماده‌ای شروع کنیم؟</span><h2 data-fa="ایده یا سفارشی داری؟<br><em>بیا صحبت کنیم.</em>" data-en="Have an idea or a project?<br><em>Let's talk.</em>">ایده یا سفارشی داری؟<br><em>بیا صحبت کنیم.</em></h2><p data-fa="برای سفارش سایت، ربات تلگرام یا رفع خطا، مستقیماً به آیدی من پیام بده." data-en="For website projects, Telegram bots or debugging, message me directly.">برای سفارش سایت، ربات تلگرام یا رفع خطا، مستقیماً به آیدی من پیام بده.</p></div><a class="contact-button" href="https://t.me/Borhan_SK" target="_blank" rel="noopener noreferrer"><span data-fa="پیام به @Borhan_SK" data-en="Message @Borhan_SK">پیام به @Borhan_SK</span><b>↗</b></a>
     </section>
   </main>
 
-  <footer class="footer page-width">
-    <a class="footer-brand" href="#home"><span class="brand-icon small"><span>✦</span></span><span><b>BORHAN<span>_SK</span></b><small>طراحی و توسعه با Borhan_SK</small></span></a>
-    <div class="footer-links">
-      <a href="https://t.me/estikr_sex" target="_blank" rel="noopener noreferrer">کانال اول <span>↗</span></a>
-      <a href="https://t.me/nod_estikr" target="_blank" rel="noopener noreferrer">کانال دوم <span>↗</span></a>
-    </div>
-    <div class="footer-bottom">
-      <span>© <span id="currentYear"></span> تمامی حقوق محفوظ است.</span>
-      <span>سازنده: <a href="https://t.me/Borhan_SK" target="_blank" rel="noopener noreferrer">Borhan_SK · @Borhan_SK</a></span>
-      <a class="creator-channel" href="https://t.me/Borhan_SK_bot" target="_blank" rel="noopener noreferrer">کانال سازنده: @Borhan_SK_bot ↗</a>
-    </div>
+  <footer class="footer wrap">
+    <div class="footer-main"><a class="footer-brand" href="#home"><img src="assets/images/borhan-sk-logo.webp" alt="Borhan_SK logo"><span><b>Borhan<span>_SK</span></b><small data-fa="طراحی سایت · ربات تلگرام · دیباگ" data-en="Websites · Telegram bots · Debugging">طراحی سایت · ربات تلگرام · دیباگ</small></span></a><a class="footer-telegram" href="https://t.me/Borhan_SK" target="_blank" rel="noopener noreferrer"><span data-fa="ارتباط در تلگرام" data-en="Contact on Telegram">ارتباط در تلگرام</span> ↗</a></div>
+    <div class="footer-bottom"><span data-fa="© تمامی حقوق محفوظ است." data-en="© All rights reserved.">© تمامی حقوق محفوظ است.</span><span data-fa="ساخته شده توسط Borhan_SK" data-en="Made by Borhan_SK">ساخته شده توسط Borhan_SK</span></div>
   </footer>
 
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "کانال‌های تلگرام Borhan_SK",
-    "url": "https://dborhansk.github.io/telegram-promo-site/",
-    "inLanguage": "fa",
-    "creator": {"@type": "Person", "name": "Borhan_SK", "url": "https://t.me/Borhan_SK"}
+    "@context":"https://schema.org",
+    "@type":"Person",
+    "name":"Borhan_SK",
+    "url":"https://dborhansk.github.io/FreeMedia/",
+    "sameAs":["https://t.me/Borhan_SK","https://t.me/Borhan_SK_bot"],
+    "knowsAbout":["Website development","Telegram bot development","Software debugging"]
   }
   </script>
 </body>
