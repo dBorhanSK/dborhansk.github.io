@@ -1,0 +1,76 @@
+/* Borhan_SK unified developer identity — visual layer shared by the public site and owner panel. */
+:root{
+  --bg:#060b14;
+  --bg2:#091323;
+  --panel:#0b1a2c;
+  --panel2:#10243a;
+  --line:#24415d;
+  --line-soft:#172d45;
+  --cyan:#37e6e5;
+  --blue:#368dff;
+  --blue-deep:#216bd9;
+  --grad:linear-gradient(118deg,#37e6e5 0%,#368dff 55%,#806cff 100%);
+  --radius:18px;
+}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{background:#060b14}
+body::before{
+  background:
+    radial-gradient(820px 560px at 8% 2%,rgba(35,128,255,.16),transparent 68%),
+    radial-gradient(720px 480px at 95% 38%,rgba(55,230,229,.10),transparent 66%),
+    linear-gradient(rgba(75,145,190,.035) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(75,145,190,.035) 1px,transparent 1px),
+    linear-gradient(150deg,#071222,#050a12 72%);
+  background-size:auto,auto,42px 42px,42px 42px,auto;
+}
+.site-header{background:rgba(5,11,20,.86);border-bottom-color:rgba(63,132,174,.22);backdrop-filter:blur(20px)}
+.brand-mark{filter:drop-shadow(0 0 13px rgba(55,230,229,.38))}
+.brand-name span{color:var(--cyan)}
+.button-primary{background:var(--grad);box-shadow:0 12px 34px -17px rgba(55,230,229,.65)}
+.button-primary:hover{box-shadow:0 15px 38px -14px rgba(55,230,229,.7);filter:brightness(1.08)}
+.hero-section{position:relative;isolation:isolate}
+.hero-art{isolation:isolate}
+.hero-art::before{
+  content:"";position:absolute;z-index:-2;inset:5% 1%;border:1px solid rgba(55,230,229,.08);border-radius:50%;
+  background:linear-gradient(rgba(70,170,210,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(70,170,210,.055) 1px,transparent 1px);
+  background-size:28px 28px;mask-image:radial-gradient(ellipse,black 10%,transparent 73%);
+}
+.code-window{border-color:rgba(75,160,197,.48);box-shadow:0 35px 100px -42px #000,0 0 62px rgba(34,139,220,.17),inset 0 1px rgba(255,255,255,.035)}
+.window-bar{background:linear-gradient(90deg,#122b48,#10263e)}
+.floating-chip{border-color:rgba(55,230,229,.27);box-shadow:0 22px 65px -35px #000,0 0 25px rgba(55,230,229,.07)}
+.trust-strip{background:rgba(8,21,36,.78);border-color:rgba(64,135,174,.22)}
+.section-muted{background:linear-gradient(180deg,rgba(10,24,42,.95),rgba(7,17,30,.97));border-color:rgba(55,112,154,.2)}
+.section-dark{background:rgba(4,10,19,.78);border-color:rgba(55,112,154,.17)}
+.service-card,.project-card,.feedback-panel,.order-form,.contact-form,.order-chat-panel{
+  border-radius:17px;border-color:rgba(75,135,174,.23);background:linear-gradient(145deg,rgba(14,32,52,.9),rgba(8,19,33,.93));
+  box-shadow:0 22px 55px -42px rgba(0,0,0,.8);backdrop-filter:blur(10px)
+}
+.service-card{transition:transform .24s ease,border-color .24s ease,box-shadow .24s ease}
+.service-card:hover{transform:translateY(-6px);border-color:rgba(55,230,229,.55);box-shadow:0 25px 55px -38px rgba(25,190,220,.26)}
+.service-icon{box-shadow:inset 0 0 20px rgba(55,230,229,.08)}
+.project-card{overflow:hidden;transition:transform .22s ease,border-color .22s ease}
+.project-card:hover{transform:translateY(-4px);border-color:rgba(55,230,229,.42)}
+.project-visual{background:linear-gradient(140deg,rgba(24,64,98,.7),rgba(8,20,35,.9))}
+.feedback-item{border-color:rgba(75,135,174,.2)}
+input,select,textarea{border-radius:11px}
+input:focus,select:focus,textarea:focus{border-color:var(--cyan)!important;box-shadow:0 0 0 3px rgba(55,230,229,.1)!important}
+.order-aside{border-color:rgba(55,230,229,.18);background:rgba(55,230,229,.045)}
+.contact-mini>div{display:flex;flex-wrap:wrap;gap:12px 18px}
+.contact-mini a{color:var(--cyan);font-weight:750}
+.work-foot{align-items:center;gap:16px;flex-wrap:wrap}
+.work-foot-actions{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.work-foot-actions .text-link{white-space:nowrap}
+.social-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.social-card{min-width:0;border-color:rgba(55,230,229,.18);background:rgba(12,31,49,.68);border-radius:13px}
+.social-card:hover{border-color:rgba(55,230,229,.55);transform:translateY(-3px)}
+.site-footer{border-top:1px solid rgba(70,130,170,.15)}
+.owner-access-quiet{box-shadow:0 6px 25px rgba(0,0,0,.25)}
+/* Owner workspace remains visually consistent with the public developer portfolio. */
+.owner-header,.owner-login,.owner-app,.owner-sidebar,.owner-panel,.record-card,.owner-edit-form{border-color:rgba(75,135,174,.24)}
+.owner-login,.owner-app,.owner-sidebar,.owner-panel,.record-card,.owner-edit-form{background:linear-gradient(145deg,rgba(14,32,52,.96),rgba(7,17,30,.97))}
+@media(max-width:700px){
+  .social-cards{grid-template-columns:1fr}
+  .work-foot-actions{width:100%;gap:12px}
+  .hero-art::before{inset:0}
+}
+@media(prefers-reduced-motion:reduce){.service-card,.project-card,.social-card{transition:none}}

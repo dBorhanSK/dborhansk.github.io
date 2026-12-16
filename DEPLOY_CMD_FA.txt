@@ -1,0 +1,27 @@
+راهنمای انتشار یکپارچه Borhan_SK روی آدرس اصلی GitHub Pages
+
+۱) در GitHub یک مخزن Public با نام دقیق dborhansk.github.io بساز. مخزن FreeMedia را می‌توانی نگه داری؛ لازم نیست حذفش کنی.
+۲) ZIP را در Downloads استخراج کن؛ پوشه Borhan_SK-unified-site را خواهی داشت.
+۳) CMD را باز کن و هر دستور را جداگانه اجرا کن:
+
+cd /d "%USERPROFILE%\Downloads\Borhan_SK-unified-site"
+
+git init -b main
+
+git add .
+
+git commit -m "Launch unified Borhan_SK website"
+
+git remote add origin https://github.com/dBorhanSK/dborhansk.github.io.git
+
+git push -u origin main
+
+۴) در مخزن جدید وارد Settings → Pages شو و Deploy from a branch، شاخه main و پوشه /(root) را انتخاب کن.
+۵) در Appwrite Console → پروژه Borhan_SK → Add a platform → Web، hostname برابر dborhansk.github.io را اضافه کن. localhost و 127.0.0.1 را هم برای تست محلی نگه دار.
+۶) بررسی کن شناسه‌های Appwrite در assets/js/config.js با پروژه و حساب مالک تو یکی باشد. برای سفارش واقعی، Functionهای order_chat و delivery_link هم باید Deploy شده باشند.
+
+آدرس سایت: https://dborhansk.github.io/
+ارتباط: https://t.me/Borhan_SK
+نمونه‌کارها: https://t.me/Borhan_SK_bot
+
+مهم: فایل .env را به GitHub ارسال نکن و هرگز API Key را داخل فایل‌های عمومی قرار نده.
