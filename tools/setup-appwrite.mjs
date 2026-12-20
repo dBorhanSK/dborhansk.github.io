@@ -213,7 +213,7 @@ async function ensureBucket() {
     ],
     fileSecurity: true,
     enabled: true,
-    maximumFileSize: 50 * 1024 * 1024,
+    maximumFileSize: 50000000,
     allowedFileExtensions: [],
     encryption: true,
     stripMetadata: true,
