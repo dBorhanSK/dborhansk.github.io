@@ -4,7 +4,7 @@ export const SITE_CONFIG = {
   appwriteEndpoint: 'https://fra.cloud.appwrite.io/v1',
   appwriteProjectId: '6af9a0a7000035d5d551',
   appwriteDatabaseId: 'borhan_sk',
-  appwriteOwnerUserId: '6afef76b00124e0aa655',
+  appwriteOwnerUserId: '6b2770e7001913ff6159',
   appwriteBucketId: 'client_files',
   appwriteDeliveryFunctionId: 'delivery_link',
   appwriteChatFunctionId: 'order_chat',
